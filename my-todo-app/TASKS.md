@@ -25,7 +25,7 @@ This document outlines the tasks required to execute the development of the Task
    - Add an input field for entering task text. ✅
    - Add a button to submit new tasks. ✅
    - Implement functionality to add tasks to the state. ✅
-
+  
 ### Step 3: Implement Task Display and Basic Operations
 1. Create the `TaskList` component:
    - Display the list of tasks. ✅
